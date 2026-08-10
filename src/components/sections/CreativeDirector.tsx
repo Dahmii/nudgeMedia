@@ -20,7 +20,7 @@ export function CreativeDirector() {
             <div className="absolute inset-0 bg-gradient-to-tr from-nudge-black/40 to-transparent mix-blend-multiply" />
             {/* Placeholder for Director Image */}
             <div className="w-full h-[120%] bg-neutral-800 flex items-center justify-center">
-             <img src="public/assets/mayowa.jpg" alt=""  />
+             <img src="/assets/mayowa.JPG" alt=""  />
             </div>
           </motion.div>
         </div>
@@ -47,7 +47,7 @@ export function CreativeDirector() {
             </p>
           </div>
           <div className="mt-12">
-            <img src="public/assets/afobaje2.png" alt="Signature" className="h-60 opacity-50 invert" />
+            <img src="/assets/afobaje2.png" alt="Signature" className="h-60 opacity-50 invert" />
           </div>
         </motion.div>
       </div>
