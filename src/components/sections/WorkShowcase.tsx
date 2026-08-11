@@ -34,7 +34,7 @@ export function WorkShowcase() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
           >
-            Work in Motion
+            Some of Our Best Works
           </motion.h2>
         </div>
 
