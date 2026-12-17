@@ -1,0 +1,8 @@
+# Nudge Media
+# All public content is crawlable. CSS, JS, images and video must stay
+# crawlable so search engines can render and understand the page.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.nudgemediang.com/sitemap.xml
